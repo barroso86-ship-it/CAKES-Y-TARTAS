@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-crema: #FFFDF5;
+  --color-chocolate: #3D2B1F;
+  --color-chocolate-light: #5D4637;
+  --color-rosa: #F4C2C2;
+  --color-rosa-dark: #E19A9A;
+}
+
+body {
+  @apply bg-crema text-chocolate font-sans;
+}
+
+.recipe-card {
+  @apply bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-chocolate/5;
+}
+
+.btn-primary {
+  @apply bg-chocolate text-crema px-6 py-3 rounded-full font-medium hover:bg-chocolate-light transition-colors;
+}
+
+.badge {
+  @apply px-2 py-1 rounded-md text-xs font-semibold uppercase tracking-wider;
+}
+
